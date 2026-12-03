@@ -16,14 +16,16 @@
 </p>
 <p align="center">
 <a href="https://github.com/Alvinagustus/provider-endpoint-healer"><img src="./assets/track-peh.svg" width="49%" alt="provider-endpoint-healer"></a>
+<a href="https://github.com/Alvinagustus/spillway"><img src="./assets/track-spillway.svg" width="49%" alt="Spillway"></a>
 </p>
 
 <p align="center">
 <a href="https://aegispolicy.vercel.app"><img src="https://img.shields.io/badge/▶_AEGIS-LIVE_DEMO-38BDF8?style=for-the-badge&labelColor=0B1220" alt="Aegis demo"></a>
 <a href="https://overclockgame.vercel.app"><img src="https://img.shields.io/badge/▶_OVERCLOCK-PLAY_DEMO-A78BFA?style=for-the-badge&labelColor=0B1220" alt="Overclock demo"></a>
+<a href="https://spillway-base.vercel.app"><img src="https://img.shields.io/badge/▶_SPILLWAY-LIVE_DEMO-4ADE80?style=for-the-badge&labelColor=0B1220" alt="Spillway demo"></a>
 </p>
 
-> All projects are hackathon builds, not production-ready. NEAR projects run on testnet only.
+> All projects are hackathon builds, not production-ready. Onchain projects run on testnet only.
 
 ## 📖 TRACK DETAILS
 
@@ -179,6 +181,44 @@ It provides visibility into endpoint health without taking control of Hermes pro
 - No required external dependencies.
 
 <sub>PEH complements Hermes' built-in `fallback_model`; it does not replace automatic provider failover.</sub>
+
+---
+
+### 🌊 Spillway
+
+**x402 revenue fills the operating reserve first. Only the overflow buys B20 tokenized stocks on Base.** Built for Base Builder Quest — Stocks Maxxing Season (Track: Agentic Stock Finance).
+
+<p>
+  <a href="https://github.com/Alvinagustus/spillway">
+    <img src="https://img.shields.io/badge/SOURCE%20CODE-0B1220?style=for-the-badge&logo=github&logoColor=4ADE80" alt="Spillway source code" />
+  </a>
+  <a href="https://spillway-base.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE%20DEMO-0B1220?style=for-the-badge&logo=vercel&logoColor=4ADE80" alt="Spillway live demo" />
+  </a>
+  <img src="https://img.shields.io/badge/BASE-SEPOLIA-4ADE80?style=for-the-badge" alt="Base Sepolia" />
+</p>
+
+Spillway is an onchain treasury, working-capital rail, and paid B20 intelligence service for autonomous agents on Base. It reads live Base Mainnet telemetry across all 10 Coinbase B20 tokenized stock precompiles and Chainlink Total-Return NAV feeds, monetizes that intelligence via HTTP 402 (x402), and routes earned USDC through a reserve-first smart contract treasury.
+
+Because reserve protection, LTV ceilings, and corporate-action freezes are enforced at the EVM layer, Spillway is framework-agnostic and works with any AI agent framework or custom controller.
+
+**Core capabilities**
+
+- Three-stage revenue waterfall: operating reserve floor first, 50% automatic debt service second, B20 equity accumulation from overflow only.
+- Working-capital credit line capped strictly below 30% LTV with autonomous crash deleveraging.
+- Live Base Mainnet multicall across all 10 B20 precompiles (`decimals = 8`, `uiMultiplier()`, `pausedFeatures()`, `PolicyRegistry`) and Chainlink NAV feeds.
+- HTTP 402 (`x402` v2) paid B20 intelligence endpoint, A2A agent card (`/.well-known/agent.json`), and ERC-8021 Builder Code attribution (`bc_p16u0hwo`).
+
+**Technology**
+
+`Solidity 0.8.28` `TypeScript` `Base` `x402` `ERC-8021` `B20` `Chainlink NAV` `Hardhat` `viem` `React 19` `Vite` `Vercel`
+
+**Verification**
+
+- 16/16 automated tests passing across Solidity invariants, x402 agent loop, API routes, and live Base Mainnet B20 telemetry.
+- Deployed and verified end-to-end on Base Sepolia (`SpillwayTreasury`).
+
+<sub>Not audited. Execution contracts run on Base Sepolia testnet only; not investment advice or production-ready software.</sub>
 
 </details>
 
