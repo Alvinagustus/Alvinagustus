@@ -18,11 +18,15 @@
 <a href="https://github.com/Alvinagustus/provider-endpoint-healer"><img src="./assets/track-peh.svg" width="49%" alt="provider-endpoint-healer"></a>
 <a href="https://github.com/Alvinagustus/spillway"><img src="./assets/track-spillway.svg" width="49%" alt="Spillway"></a>
 </p>
+<p align="center">
+<a href="https://github.com/Alvinagustus/gifty"><img src="./assets/track-gifty.svg" width="49%" alt="Gifty."></a>
+</p>
 
 <p align="center">
 <a href="https://aegispolicy.vercel.app"><img src="https://img.shields.io/badge/▶_AEGIS-LIVE_DEMO-38BDF8?style=for-the-badge&labelColor=0B1220" alt="Aegis demo"></a>
 <a href="https://overclockgame.vercel.app"><img src="https://img.shields.io/badge/▶_OVERCLOCK-PLAY_DEMO-A78BFA?style=for-the-badge&labelColor=0B1220" alt="Overclock demo"></a>
 <a href="https://spillway-base.vercel.app"><img src="https://img.shields.io/badge/▶_SPILLWAY-LIVE_DEMO-4ADE80?style=for-the-badge&labelColor=0B1220" alt="Spillway demo"></a>
+<a href="https://usegifty.netlify.app"><img src="https://img.shields.io/badge/▶_GIFTY.-LIVE_DEMO-E84A27?style=for-the-badge&labelColor=0B1220" alt="Gifty live demo"></a>
 </p>
 
 > All projects are hackathon builds, not production-ready. Onchain projects run on testnet only.
@@ -219,6 +223,40 @@ Because reserve protection, LTV ceilings, and corporate-action freezes are enfor
 - Deployed and verified end-to-end on Base Sepolia (`SpillwayTreasury`).
 
 <sub>Not audited. Execution contracts run on Base Sepolia testnet only; not investment advice or production-ready software.</sub>
+
+---
+
+### 🎁 Gifty.
+
+**One shared table to pick a gift they’ll actually keep.** Built for Netlify Unwrapped — Week 1 (Theme: Gifting · Primitive: Netlify Server).
+
+<p>
+  <a href="https://github.com/Alvinagustus/gifty">
+    <img src="https://img.shields.io/badge/SOURCE%20CODE-0B1220?style=for-the-badge&logo=github&logoColor=E84A27" alt="Gifty source code" />
+  </a>
+  <a href="https://usegifty.netlify.app">
+    <img src="https://img.shields.io/badge/LIVE%20DEMO-0B1220?style=for-the-badge&logo=netlify&logoColor=E84A27" alt="Gifty live demo" />
+  </a>
+  <img src="https://img.shields.io/badge/NETLIFY-SERVER-E84A27?style=for-the-badge" alt="Netlify Server" />
+</p>
+
+Gifty. is a zero-signup, real-time collaborative group gifting war room built on a single persistent **Netlify Server** runtime (`netlify/server/index.mjs`). Friends open a shared `#ROOM-CODE` link, enter their name in one second, pin ideas like index cards, rubber-stamp out clutter (`ALREADY OWNS`, `TOO CLUTTERY`, `OVER BUDGET`), upvote top contenders, and watch the sticky **Thermal Split Receipt** recalculate live across every open screen.
+
+**Core capabilities**
+
+- Real-time multiplayer sync over `wss://` WebSockets (`Express` + `ws`) with live presence avatars and a 1-click **Try Live Demo Room** spawning three simulated teammates (*Maya, Sam, Jordan*).
+- Zero-drop lifecycle with `@netlify/server` `onShutdown` (close code `1012` paired with `0ms` client auto-reconnect) and serialized `@netlify/blobs` snapshots wrapped in `getContext().waitUntil()`.
+- SSRF-hardened server-side OpenGraph & JSON-LD link scraper (`/api/scrape`) with pre-fetch & per-redirect DNS IP validation and a 3-second fallback card.
+- Live Thermal Split Receipt with mixed custom pledges + equal splits, `+ Custom` category tags, and 1-click group-chat summary export.
+
+**Technology**
+
+`Node.js 24+` `Netlify Server` `Netlify Blobs` `Express` `WebSockets (ws)` `React 19` `Vite` `Tailwind CSS` `Cheerio`
+
+**Verification**
+
+- 25/25 automated unit, SSRF security, split-math, and WebSocket lifecycle (`1012`) tests passing.
+- Desktop (`1440×900`) & mobile (`390×844`) Playwright E2E suite passing with 0 console/page errors.
 
 </details>
 
