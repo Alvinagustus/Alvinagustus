@@ -2,31 +2,36 @@
 
 <p align="center"><img src="./assets/player.svg" width="100%" alt="Player card"></p>
 
-## 🏆 HACKATHON TRACKS
+## 🏆 ACTIVE HACKATHON TRACKS
 
 <sub>Click a card to open the repository.</sub>
 
 <p align="center">
-<a href="https://github.com/Alvinagustus/Unclesprite"><img src="./assets/track-unclesprite.svg" width="49%" alt="Unclesprite"></a>
+<a href="https://github.com/Alvinagustus/gifty"><img src="./assets/track-gifty.svg" width="49%" alt="Gifty."></a>
+<a href="https://github.com/Alvinagustus/spillway"><img src="./assets/track-spillway.svg" width="49%" alt="Spillway"></a>
+</p>
+<p align="center">
 <a href="https://github.com/Alvinagustus/bugboing"><img src="./assets/track-bugboing.svg" width="49%" alt="bugboing"></a>
 </p>
+
+## 🗂️ PORTFOLIO ARCHIVE
+
+<sub>Past hackathon builds kept as engineering portfolio projects.</sub>
+
 <p align="center">
 <a href="https://github.com/Alvinagustus/aegis"><img src="./assets/track-aegis.svg" width="49%" alt="aegis"></a>
 <a href="https://github.com/Alvinagustus/Overclock"><img src="./assets/track-overclock.svg" width="49%" alt="Overclock"></a>
 </p>
 <p align="center">
+<a href="https://github.com/Alvinagustus/Unclesprite"><img src="./assets/track-unclesprite.svg" width="49%" alt="Unclesprite"></a>
 <a href="https://github.com/Alvinagustus/provider-endpoint-healer"><img src="./assets/track-peh.svg" width="49%" alt="provider-endpoint-healer"></a>
-<a href="https://github.com/Alvinagustus/spillway"><img src="./assets/track-spillway.svg" width="49%" alt="Spillway"></a>
-</p>
-<p align="center">
-<a href="https://github.com/Alvinagustus/gifty"><img src="./assets/track-gifty.svg" width="49%" alt="Gifty."></a>
 </p>
 
 <p align="center">
+<a href="https://usegifty.netlify.app"><img src="https://img.shields.io/badge/▶_GIFTY.-LIVE_DEMO-E84A27?style=for-the-badge&labelColor=0B1220" alt="Gifty live demo"></a>
+<a href="https://spillway-base.vercel.app"><img src="https://img.shields.io/badge/▶_SPILLWAY-LIVE_DEMO-4ADE80?style=for-the-badge&labelColor=0B1220" alt="Spillway demo"></a>
 <a href="https://aegispolicy.vercel.app"><img src="https://img.shields.io/badge/▶_AEGIS-LIVE_DEMO-38BDF8?style=for-the-badge&labelColor=0B1220" alt="Aegis demo"></a>
 <a href="https://overclockgame.vercel.app"><img src="https://img.shields.io/badge/▶_OVERCLOCK-PLAY_DEMO-A78BFA?style=for-the-badge&labelColor=0B1220" alt="Overclock demo"></a>
-<a href="https://spillway-base.vercel.app"><img src="https://img.shields.io/badge/▶_SPILLWAY-LIVE_DEMO-4ADE80?style=for-the-badge&labelColor=0B1220" alt="Spillway demo"></a>
-<a href="https://usegifty.netlify.app"><img src="https://img.shields.io/badge/▶_GIFTY.-LIVE_DEMO-E84A27?style=for-the-badge&labelColor=0B1220" alt="Gifty live demo"></a>
 </p>
 
 > All projects are hackathon builds, not production-ready. Onchain projects run on testnet only.
