@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-comet.svg" width="100%" alt="Alvin Augustus — Onchain Policy Engines & Autonomous Agent Guardrails" />
+  <img src="./assets/banner-comet.svg?v=2" width="100%" alt="Alvin Augustus — Onchain Policy Engines and Autonomous Agent Guardrails" />
 </p>
 
 I build **bounded autonomous agents**, **onchain treasury & policy guardrails**, and **realtime web applications** — focusing on systems where hard invariants live in smart contracts or verified CLIs rather than trusting LLM outputs blindly.
