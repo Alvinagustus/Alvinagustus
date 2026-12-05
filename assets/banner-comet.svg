@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Alvin Augustus — Onchain Policy Engines & Autonomous Agent Guardrails">
+  <defs>
+    <linearGradient id="cometBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0b0d" />
+      <stop offset="65%" stop-color="#0d1322" />
+      <stop offset="100%" stop-color="#0a1938" />
+    </linearGradient>
+    <linearGradient id="cometTrail" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0052ff" stop-opacity="0" />
+      <stop offset="55%" stop-color="#0052ff" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#0052ff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0052ff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#cometBg)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="17.25" fill="none" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#1e293b" stroke-opacity="0.45" stroke-width="1">
+    <line x1="820" y1="0" x2="820" y2="260" />
+    <line x1="0" y1="196" x2="1200" y2="196" />
+  </g>
+
+  <!-- Comet orbital arcs & star motif (subtle Suisei comet-blue nod) -->
+  <g fill="none">
+    <ellipse cx="1010" cy="120" rx="145" ry="52" transform="rotate(-18 1010 120)" stroke="#1d4ed8" stroke-opacity="0.4" stroke-width="1.2" />
+    <ellipse cx="1010" cy="120" rx="95" ry="34" transform="rotate(-18 1010 120)" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="4 6" />
+    <path d="M 855 182 Q 950 132 1068 74" stroke="url(#cometTrail)" stroke-width="2.6" stroke-linecap="round" />
+  </g>
+  <circle cx="1068" cy="74" r="24" fill="url(#starGlow)" />
+  <path d="M 1068 62 L 1071 71 L 1080 74 L 1071 77 L 1068 86 L 1065 77 L 1056 74 L 1065 71 Z" fill="#e0f2fe" />
+  <circle cx="910" cy="64" r="1.8" fill="#7dd3fc" fill-opacity="0.8" />
+  <circle cx="1132" cy="148" r="1.5" fill="#93c5fd" fill-opacity="0.7" />
+  <circle cx="965" cy="166" r="1.4" fill="#60a5fa" fill-opacity="0.6" />
+
+  <!-- Left Typography -->
+  <text x="56" y="64" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="2.2">
+    ALVINAGUSTUS · BUILDER PROFILE
+  </text>
+  <text x="56" y="122" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="600" letter-spacing="-1.2">
+    Alvin Augustus
+  </text>
+  <text x="56" y="160" fill="#a8acb3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">
+    Onchain policy engines, bounded AI agent rails &amp; realtime web systems.
+  </text>
+
+  <!-- Bottom Metadata Strip -->
+  <text x="56" y="232" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    FOCUS:  BASE · NEAR · X402 · SOLIDITY · RUST · TYPESCRIPT · PYTHON
+  </text>
+  <text x="1144" y="232" text-anchor="end" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    X / @AlvinAgustus
+  </text>
+</svg>
