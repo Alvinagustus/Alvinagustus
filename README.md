@@ -1,32 +1,32 @@
 <p align="center">
-  <img src="./assets/banner-comet.svg?v=2" width="100%" alt="Alvin Augustus — Onchain Policy Engines and Autonomous Agent Guardrails" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Alvin Augustus profile banner" />
 </p>
 
 I build **bounded autonomous agents**, **onchain treasury & policy guardrails**, and **realtime web applications** — focusing on systems where hard invariants live in smart contracts or verified CLIs rather than trusting LLM outputs blindly.
 
 ---
 
-### Featured Builds
+### Active / Live Builds
 
-| Project | Focus | Stack | Live / Code |
+| Project | Event / Context | Stack | Live / Code |
 | :--- | :--- | :--- | :--- |
-| **[Spillway](https://github.com/Alvinagustus/spillway)** | Reserve-first B20 tokenized stock treasury, 30% LTV credit rail & x402 v2 reference intel on Base (`bc_p16u0hwo`, 24/24 tests) | `Solidity` `TypeScript` `Base` `x402` | [Live Demo](https://spillway-base.vercel.app) · [Repo](https://github.com/Alvinagustus/spillway) |
-| **[Gifty.](https://github.com/Alvinagustus/gifty)** | Zero-signup collaborative group gifting & live WebSocket thermal split receipt on Netlify Server (25/25 tests) | `Node.js` `WebSockets` `React 19` | [Live Demo](https://usegifty.netlify.app) · [Repo](https://github.com/Alvinagustus/gifty) |
-| **[Aegis](https://github.com/Alvinagustus/aegis)** | On-chain policy layer for NEAR Chain Signatures controlling ETH/BTC with AI risk review & guardian vetoes | `Rust` `NEAR` `MPC` | [Live Demo](https://aegispolicy.vercel.app) · [Repo](https://github.com/Alvinagustus/aegis) |
-| **[Overclock](https://github.com/Alvinagustus/Overclock)** | Real-money AI agent duels on NEAR with on-chain commit-reveal matchmaking & automated rake burn | `Rust` `NEAR` `TypeScript` | [Play Demo](https://overclockgame.vercel.app) · [Repo](https://github.com/Alvinagustus/Overclock) |
-
-> *Note: Hackathon builds run on testnets (Base Sepolia / NEAR Testnet) and are unaudited experimental software.*
+| **[Spillway](https://github.com/Alvinagustus/spillway)** | Base Builder Quest — Stocks Maxxing Season · Reserve-first B20 stock treasury, 30% LTV credit rail & x402 v2 reference intel (`bc_p16u0hwo`, 24/24 tests) | `Solidity` `TypeScript` `Base` `x402` | [Live Demo](https://spillway-base.vercel.app) · [Repo](https://github.com/Alvinagustus/spillway) |
+| **[Gifty.](https://github.com/Alvinagustus/gifty)** | Netlify Unwrapped — Week 1 · Zero-signup collaborative group gifting & live WebSocket thermal split receipt on Netlify Server (25/25 tests) | `Node.js` `WebSockets` `React 19` | [Live Demo](https://usegifty.netlify.app) · [Repo](https://github.com/Alvinagustus/gifty) |
+| **[bugboing](https://github.com/Alvinagustus/bugboing)** | KaneCLI Online Hackathon · Strict Kane-verified fail → fix → rerun CLI wrapper (no `run_end` pass = no green) | `TypeScript` `CLI` | [Repo](https://github.com/Alvinagustus/bugboing) |
 
 ---
 
-### Agent Guardrails & Tooling
+### Past Builds & Archive
 
-| Repository | What It Does | Language |
-| :--- | :--- | :--- |
-| **[scope-fence](https://github.com/Alvinagustus/scope-fence)** | Per-session directory write guardrail for Hermes Agent | `Python` |
-| **[provider-endpoint-healer](https://github.com/Alvinagustus/provider-endpoint-healer)** | Hermes plugin that health-checks model endpoints and auto-swaps on failure with cost guards | `Python` |
-| **[bugboing](https://github.com/Alvinagustus/bugboing)** | Strict Kane-verified fail → fix → rerun CLI wrapper (no `run_end` pass = no green) | `TypeScript` |
-| **[Unclesprite](https://github.com/Alvinagustus/Unclesprite)** | Paranoid personal agent inside a Fly.io Sprite bunker using checkpointing & connector isolation | `TypeScript` |
+| Project | Summary | Stack | Live / Code |
+| :--- | :--- | :--- | :--- |
+| **[Aegis](https://github.com/Alvinagustus/aegis)** | On-chain policy layer for NEAR Chain Signatures controlling ETH/BTC with AI risk review & guardian vetoes | `Rust` `NEAR` `MPC` | [Live Demo](https://aegispolicy.vercel.app) · [Repo](https://github.com/Alvinagustus/aegis) |
+| **[Overclock](https://github.com/Alvinagustus/Overclock)** | Real-money AI agent duels on NEAR with on-chain commit-reveal matchmaking & automated rake burn | `Rust` `NEAR` `TypeScript` | [Play Demo](https://overclockgame.vercel.app) · [Repo](https://github.com/Alvinagustus/Overclock) |
+| **[Unclesprite](https://github.com/Alvinagustus/Unclesprite)** | Paranoid personal agent inside a Fly.io Sprite bunker using checkpointing & connector isolation | `TypeScript` `Fly.io` | [Repo](https://github.com/Alvinagustus/Unclesprite) |
+| **[scope-fence](https://github.com/Alvinagustus/scope-fence)** | Per-session directory write guardrail for Hermes Agent | `Python` | [Repo](https://github.com/Alvinagustus/scope-fence) |
+| **[provider-endpoint-healer](https://github.com/Alvinagustus/provider-endpoint-healer)** | Hermes plugin that health-checks model endpoints and auto-swaps on failure with cost guards | `Python` | [Repo](https://github.com/Alvinagustus/provider-endpoint-healer) |
+
+> *Note: Projects listed here are hackathon and builder-quest builds (including Base Builder Quest, Netlify Unwrapped, KaneCLI, and past NEAR hackathons), not production software. Onchain builds (Spillway, Aegis, Overclock) run on testnets only (Base Sepolia / NEAR Testnet) and are unaudited.*
 
 ---
 
