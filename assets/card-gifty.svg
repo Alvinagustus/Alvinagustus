@@ -1,40 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="192" viewBox="0 0 580 192" role="img" aria-label="Gifty project card">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="196" viewBox="0 0 440 196" role="img" aria-label="Gifty project card">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#090f1d" />
       <stop offset="100%" stop-color="#0d182d" />
     </linearGradient>
     <radialGradient id="glow" cx="95%" cy="10%" r="55%">
-      <stop offset="0%" stop-color="#f97316" stop-opacity="0.18" />
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.2" />
       <stop offset="100%" stop-color="#090f1d" stop-opacity="0" />
     </radialGradient>
   </defs>
-  <rect width="580" height="192" rx="14" fill="url(#bg)" />
-  <rect width="580" height="192" rx="14" fill="url(#glow)" />
-  <rect x="0.75" y="0.75" width="578.5" height="190.5" rx="13.5" fill="none" stroke="#1e3a5f" stroke-opacity="0.7" stroke-width="1.2" />
-  <rect x="0" y="24" width="3.5" height="44" rx="1.75" fill="#fb923c" />
+  <rect width="440" height="196" rx="14" fill="url(#bg)" />
+  <rect width="440" height="196" rx="14" fill="url(#glow)" />
+  <rect x="0.75" y="0.75" width="438.5" height="194.5" rx="13.5" fill="none" stroke="#1e3a5f" stroke-opacity="0.75" stroke-width="1.2" />
+  <rect x="0" y="22" width="4" height="46" rx="2" fill="#fb923c" />
 
-  <!-- Top row -->
-  <text x="26" y="34" fill="#fb923c" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.4">NETLIFY UNWRAPPED · ACTIVE</text>
-  <rect x="444" y="18" width="112" height="22" rx="11" fill="#2a1610" stroke="#fb923c" stroke-opacity="0.45" stroke-width="1" />
-  <circle cx="458" cy="29" r="3" fill="#fb923c" />
-  <text x="468" y="33" fill="#fed7aa" font-family="Consolas, Menlo, monospace" font-size="10" font-weight="600">25/25 TESTS</text>
+  <text x="20" y="34" fill="#fb923c" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">NETLIFY UNWRAPPED</text>
+  <rect x="312" y="17" width="108" height="24" rx="12" fill="#2a1610" stroke="#fb923c" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="326" cy="29" r="3.2" fill="#fb923c" />
+  <text x="336" y="33.5" fill="#fed7aa" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700">25/25 PASS</text>
 
-  <!-- Title & summary -->
-  <text x="26" y="70" fill="#f8fafc" font-family="Segoe UI, Verdana, sans-serif" font-size="23" font-weight="700">Gifty.</text>
-  <text x="26" y="98" fill="#cbd5e1" font-family="Segoe UI, Verdana, sans-serif" font-size="13">Zero-signup collaborative group gifting war room with live</text>
-  <text x="26" y="118" fill="#cbd5e1" font-family="Segoe UI, Verdana, sans-serif" font-size="13">WebSocket thermal split receipts on Netlify Server.</text>
+  <text x="20" y="72" fill="#f8fafc" font-family="Segoe UI, Verdana, sans-serif" font-size="25" font-weight="700">Gifty.</text>
+  <text x="20" y="101" fill="#e2e8f0" font-family="Segoe UI, Verdana, sans-serif" font-size="14">Zero-signup group gifting war room with</text>
+  <text x="20" y="122" fill="#cbd5e1" font-family="Segoe UI, Verdana, sans-serif" font-size="14">live WebSocket split receipts on Netlify.</text>
 
-  <!-- Divider -->
-  <line x1="26" y1="140" x2="554" y2="140" stroke="#1e293b" stroke-width="1" />
+  <line x1="20" y1="142" x2="420" y2="142" stroke="#1e293b" stroke-width="1" />
 
-  <!-- Stack pills -->
-  <rect x="26" y="152" width="68" height="22" rx="6" fill="#0f1d36" stroke="#1e3a5f" stroke-width="1" />
-  <text x="60" y="167" text-anchor="middle" fill="#93c5fd" font-family="Consolas, Menlo, monospace" font-size="10.5">Node.js</text>
-  <rect x="102" y="152" width="84" height="22" rx="6" fill="#0f1d36" stroke="#1e3a5f" stroke-width="1" />
-  <text x="144" y="167" text-anchor="middle" fill="#93c5fd" font-family="Consolas, Menlo, monospace" font-size="10.5">WebSockets</text>
-  <rect x="194" y="152" width="74" height="22" rx="6" fill="#0f1d36" stroke="#1e3a5f" stroke-width="1" />
-  <text x="231" y="167" text-anchor="middle" fill="#93c5fd" font-family="Consolas, Menlo, monospace" font-size="10.5">React 19</text>
+  <rect x="20" y="154" width="70" height="25" rx="6" fill="#0f1d36" stroke="#1e3a5f" stroke-width="1" />
+  <text x="55" y="171" text-anchor="middle" fill="#93c5fd" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="600">Node.js</text>
+  <rect x="98" y="154" width="88" height="25" rx="6" fill="#0f1d36" stroke="#1e3a5f" stroke-width="1" />
+  <text x="142" y="171" text-anchor="middle" fill="#93c5fd" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="600">WebSockets</text>
+  <rect x="194" y="154" width="76" height="25" rx="6" fill="#0f1d36" stroke="#1e3a5f" stroke-width="1" />
+  <text x="232" y="171" text-anchor="middle" fill="#93c5fd" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="600">React 19</text>
 
-  <text x="554" y="167" text-anchor="end" fill="#fb923c" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="600">OPEN REPO -&gt;</text>
+  <text x="420" y="171" text-anchor="end" fill="#fb923c" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700">REPO -&gt;</text>
 </svg>

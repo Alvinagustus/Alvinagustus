@@ -1,36 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="192" viewBox="0 0 580 192" role="img" aria-label="Unclesprite project card">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="196" viewBox="0 0 440 196" role="img" aria-label="Unclesprite project card">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#090f1d" />
       <stop offset="100%" stop-color="#0d182d" />
     </linearGradient>
     <radialGradient id="glow" cx="95%" cy="10%" r="55%">
-      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.16" />
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#090f1d" stop-opacity="0" />
     </radialGradient>
   </defs>
-  <rect width="580" height="192" rx="14" fill="url(#bg)" />
-  <rect width="580" height="192" rx="14" fill="url(#glow)" />
-  <rect x="0.75" y="0.75" width="578.5" height="190.5" rx="13.5" fill="none" stroke="#1e3a5f" stroke-opacity="0.7" stroke-width="1.2" />
-  <rect x="0" y="24" width="3.5" height="44" rx="1.75" fill="#fbbf24" />
+  <rect width="440" height="196" rx="14" fill="url(#bg)" />
+  <rect width="440" height="196" rx="14" fill="url(#glow)" />
+  <rect x="0.75" y="0.75" width="438.5" height="194.5" rx="13.5" fill="none" stroke="#1e3a5f" stroke-opacity="0.75" stroke-width="1.2" />
+  <rect x="0" y="22" width="4" height="46" rx="2" fill="#fbbf24" />
 
-  <text x="26" y="34" fill="#fbbf24" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.4">HACKSGIVING FLY.IO · ARCHIVE</text>
-  <rect x="444" y="18" width="112" height="22" rx="11" fill="#2a200d" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="1" />
-  <circle cx="458" cy="29" r="3" fill="#fbbf24" />
-  <text x="468" y="33" fill="#fde68a" font-family="Consolas, Menlo, monospace" font-size="10" font-weight="600">SANDBOXED</text>
+  <text x="20" y="34" fill="#fbbf24" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">HACKSGIVING FLY.IO</text>
+  <rect x="312" y="17" width="108" height="24" rx="12" fill="#2a200d" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="326" cy="29" r="3.2" fill="#fbbf24" />
+  <text x="336" y="33.5" fill="#fde68a" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700">SANDBOXED</text>
 
-  <text x="26" y="70" fill="#f8fafc" font-family="Segoe UI, Verdana, sans-serif" font-size="23" font-weight="700">Unclesprite</text>
-  <text x="26" y="98" fill="#cbd5e1" font-family="Segoe UI, Verdana, sans-serif" font-size="13">Paranoid personal agent inside a Fly.io Sprite bunker using</text>
-  <text x="26" y="118" fill="#cbd5e1" font-family="Segoe UI, Verdana, sans-serif" font-size="13">checkpointing and connector isolation instead of raw keys.</text>
+  <text x="20" y="72" fill="#f8fafc" font-family="Segoe UI, Verdana, sans-serif" font-size="25" font-weight="700">Unclesprite</text>
+  <text x="20" y="101" fill="#e2e8f0" font-family="Segoe UI, Verdana, sans-serif" font-size="14">Paranoid personal agent in a Fly.io Sprite</text>
+  <text x="20" y="122" fill="#cbd5e1" font-family="Segoe UI, Verdana, sans-serif" font-size="14">bunker with checkpoint &amp; connector isolation.</text>
 
-  <line x1="26" y1="140" x2="554" y2="140" stroke="#1e293b" stroke-width="1" />
+  <line x1="20" y1="142" x2="420" y2="142" stroke="#1e293b" stroke-width="1" />
 
-  <rect x="26" y="152" width="84" height="22" rx="6" fill="#0f1d36" stroke="#1e3a5f" stroke-width="1" />
-  <text x="68" y="167" text-anchor="middle" fill="#93c5fd" font-family="Consolas, Menlo, monospace" font-size="10.5">TypeScript</text>
-  <rect x="118" y="152" width="64" height="22" rx="6" fill="#0f1d36" stroke="#1e3a5f" stroke-width="1" />
-  <text x="150" y="167" text-anchor="middle" fill="#93c5fd" font-family="Consolas, Menlo, monospace" font-size="10.5">Fly.io</text>
-  <rect x="190" y="152" width="76" height="22" rx="6" fill="#0f1d36" stroke="#1e3a5f" stroke-width="1" />
-  <text x="228" y="167" text-anchor="middle" fill="#93c5fd" font-family="Consolas, Menlo, monospace" font-size="10.5">Sprites</text>
+  <rect x="20" y="154" width="90" height="25" rx="6" fill="#0f1d36" stroke="#1e3a5f" stroke-width="1" />
+  <text x="65" y="171" text-anchor="middle" fill="#93c5fd" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="600">TypeScript</text>
+  <rect x="118" y="154" width="66" height="25" rx="6" fill="#0f1d36" stroke="#1e3a5f" stroke-width="1" />
+  <text x="151" y="171" text-anchor="middle" fill="#93c5fd" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="600">Fly.io</text>
+  <rect x="192" y="154" width="76" height="25" rx="6" fill="#0f1d36" stroke="#1e3a5f" stroke-width="1" />
+  <text x="230" y="171" text-anchor="middle" fill="#93c5fd" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="600">Sprites</text>
 
-  <text x="554" y="167" text-anchor="end" fill="#fbbf24" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="600">OPEN REPO -&gt;</text>
+  <text x="420" y="171" text-anchor="end" fill="#fbbf24" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700">REPO -&gt;</text>
 </svg>
