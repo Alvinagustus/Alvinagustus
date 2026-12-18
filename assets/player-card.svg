@@ -30,6 +30,6 @@
   <rect x="624" y="26" width="4" height="18" rx="2" fill="#818cf8" />
   <text x="638" y="40" fill="#818cf8" font-family="Consolas, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.1">03 // BUILDER LOOP</text>
   <text x="624" y="72" fill="#f1f5f9" font-family="Segoe UI, Verdana, sans-serif" font-size="15.5" font-weight="700">Architect · Verify · Ship</text>
-  <text x="624" y="98" fill="#cbd5e1" font-family="Segoe UI, Verdana, sans-serif" font-size="13.5">7 hackathon &amp; quest builds across</text>
-  <text x="624" y="119" fill="#cbd5e1" font-family="Segoe UI, Verdana, sans-serif" font-size="13.5">Base, NEAR, Netlify &amp; Fly.io.</text>
+  <text x="624" y="98" fill="#cbd5e1" font-family="Segoe UI, Verdana, sans-serif" font-size="13.5">14 hackathon &amp; quest builds across</text>
+  <text x="624" y="119" fill="#cbd5e1" font-family="Segoe UI, Verdana, sans-serif" font-size="13.5">Base, NEAR, OpenUI, Netlify &amp; Fly.</text>
 </svg>
