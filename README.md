@@ -11,6 +11,14 @@
 <sub>Click any card to open the repository, or launch a live deployment below.</sub>
 
 <p align="center">
+  <a href="https://github.com/Alvinagustus/montra-lvr-lab"><img src="./assets/card-montra-lvr-lab.svg?v=2" width="49%" alt="montra-lvr-lab" /></a>
+  <a href="https://github.com/Alvinagustus/opzone"><img src="./assets/card-opzone.svg?v=2" width="49%" alt="OpZone" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Alvinagustus/cad-sentry-lab"><img src="./assets/card-cad-sentry-lab.svg?v=2" width="49%" alt="cad-sentry-lab" /></a>
+  <a href="https://github.com/Alvinagustus/pocketpass"><img src="./assets/card-pocketpass.svg?v=2" width="49%" alt="PocketPass" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/Alvinagustus/lineage-audit"><img src="./assets/card-lineage-audit.svg?v=2" width="49%" alt="lineage-audit" /></a>
   <a href="https://github.com/Alvinagustus/nottoday"><img src="./assets/card-nottoday.svg?v=2" width="49%" alt="nottoday" /></a>
 </p>
@@ -31,6 +39,11 @@
 </p>
 
 <p align="center">
+  <a href="https://alvinagustus.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-ALVINAGUSTUS.GITHUB.IO-60A5FA?style=for-the-badge&labelColor=090F1D" alt="Portfolio website" /></a>
+  <a href="https://montra-lvr-lab.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-MONTRA_LVR_LAB-22D3EE?style=for-the-badge&labelColor=090F1D" alt="montra-lvr-lab live demo" /></a>
+  <a href="https://alvinagustus.github.io/opzone/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPZONE-FB7185?style=for-the-badge&labelColor=090F1D" alt="OpZone live demo" /></a>
+  <a href="https://alvinagustus.github.io/cad-sentry-lab/"><img src="https://img.shields.io/badge/LIVE_DEMO-CAD_SENTRY_LAB-F59E0B?style=for-the-badge&labelColor=090F1D" alt="cad-sentry-lab live demo" /></a>
+  <a href="https://pocketpass-delta.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-POCKETPASS-34D399?style=for-the-badge&labelColor=090F1D" alt="PocketPass live demo" /></a>
   <a href="https://alvinagustus.github.io/lineage-audit/"><img src="https://img.shields.io/badge/LIVE_DEMO-LINEAGE_AUDIT-38BDF8?style=for-the-badge&labelColor=090F1D" alt="lineage-audit live demo" /></a>
   <a href="https://nottoday-app.netlify.app"><img src="https://img.shields.io/badge/LIVE_DEMO-NOTTODAY-F59E0B?style=for-the-badge&labelColor=090F1D" alt="nottoday live demo" /></a>
   <a href="https://spillway-base.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-SPILLWAY-4ADE80?style=for-the-badge&labelColor=090F1D" alt="Spillway live demo" /></a>
@@ -91,6 +104,7 @@
 ---
 
 <p align="center">
+  <a href="https://alvinagustus.github.io/">Portfolio</a> ·
   <a href="https://x.com/AlvinAgustus">X (@AlvinAgustus)</a> ·
   <a href="https://alvinagustus.github.io/lineage-audit/">lineage-audit</a> ·
   <a href="https://nottoday-app.netlify.app">nottoday</a> ·
